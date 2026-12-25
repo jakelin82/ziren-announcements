@@ -1,0 +1,13 @@
+{
+  "revision": 1,
+  "announcement": {
+    "id": "20261224-ziren-1",
+    "title": "梓人 1.6.1 版本更新公告",
+    "body": "各位工程师、合作伙伴大家好：\n\n本次更新主要修复了公告栏的加载与展示问题。\n\n• 公告栏改为从公告仓拉取，更新后客户端自动显示。\n• 低于最低适用版本的客户端不显示本次公告。",
+    "publishedAt": "2026-12-24T08:00:00+08:00",
+    "minVersion": "1.6.0",
+    "maxVersion": null,
+    "channel": "stable",
+    "url": "https://github.com/jakelin82/ziren-announcements"
+  }
+}
