@@ -1,9 +1,14 @@
 {
-  "revision": 1,
+  "revision": 2,
   "announcement": {
-    "id": "20261225-ziren-1",
-    "title": "梓人 1.0 测试版已发布",
-    "body": "各位工程师好：\n\n梓人当前为 1.0 测试版，欢迎体验并反馈问题。\n\n• 后续新版本将通过公告栏发布，可在公告中查看版本说明并手动下载安装。\n• 如有问题或反馈建议，可通过作者微信联系。",
-    "publishedAt": "2026-12-25T10:30:00+08:00"
+    "id": "20261225-ziren-2",
+    "title": "梓人 1.1.0 补丁包已发布",
+    "body": "各位工程师好：\n\n梓人 1.1.0 补丁更新已发布，已安装旧版本的同学可下载补丁包覆盖升级。\n\n• 补丁包：ziren-1.1.0-win-x64-patch-setup.exe（约 2.3 MB）\n• 全新安装 / 重装的完整安装包稍后在本发布页提供，敬请留意。\n• 问题与反馈可通过作者微信联系。",
+    "publishedAt": "2026-12-25T23:45:00+08:00",
+    "channel": "gouwei-stable",
+    "version": "1.1.0",
+    "downloadUrl": "https://github.com/jakelin82/ziren-announcements/releases/download/v1.1.0/ziren-1.1.0-win-x64-patch-setup.exe",
+    "packageName": "ziren-1.1.0-win-x64-patch-setup.exe",
+    "packageSha256": "e0531c2441cde5133264a2ebd0289852d0f81afd4358a2a41b912a0c2be5210f"
   }
 }
