@@ -1,20 +1,14 @@
 {
-  "revision": 3,
+  "revision": 4,
   "announcement": {
-    "id": "20261226-ziren-3",
-    "title": "梓人 1.1.1 版本更新公告",
-    "body": "各位工程师好：\n\n梓人 1.1.1 版本已发布，补丁包与完整安装包均已就绪。\n\n• 已安装 1.1.0 的同学：下载补丁包覆盖升级即可（补丁仅适用于 1.1.0 基线，约 2.3 MB）。\n• 其他版本（含低于 1.1.0、跳过 1.0→1.1，或当前版本号无法识别）：请下载完整安装包覆盖安装（约 368 MB），账号、配置与历史成果数据不会丢失。\n• 本公告对所有版本可见，1.1.1 客户端会按当前版本自动给出对应的下载入口；若入口与您的版本不符，请直接选择完整安装包。\n• 旧版本客户端如只有一个下载按钮，请在发布页选择完整安装包：https://github.com/jakelin82/ziren-announcements/releases/tag/v1.1.1\n\n【反馈与致谢】\n梓人目前还是免费测试版，每一条使用意见和问题反馈对我们都很重要。欢迎通过作者微信或 GitHub Issues（https://github.com/jakelin82/ziren-announcements/issues）反馈；经核实并修复的问题，会在后续版本公告中向反馈的朋友致谢并说明修复情况。\n\n感谢各位工程师的支持与包容，我们会持续把工具做好用。",
-    "publishedAt": "2026-12-26T12:10:26+08:00",
+    "id": "20261229-ziren-4",
+    "title": "梓人 1.1.2 版本更新公告",
+    "body": "各位工程师好：\n\n梓人 1.1.2 测试版已准备就绪。本次重点：统一品牌名称、让安装升级更稳、优化界面排版，并让版本信息一目了然。\n\n【本次更新】\n• 品牌统一为“梓人”：安装向导、开始菜单、关于页与排障信息等可见界面统一名称，清理旧品牌残留。\n• 安装升级更稳、数据更安全：静默安装不再被弹窗卡住；覆盖升级会正确继承原有数据目录，配置、对话记录与历史成果不会丢失；完整包支持从任意旧版本直接覆盖安装。\n• 界面排版优化：关于与反馈页的邮箱反馈区不再被挤压；滚动条位置、右侧留白与内容间距重新调整，在不同分辨率和系统缩放下都更整洁，大屏与窄屏均已适配。\n• 版本信息透明：关于页、软件更新页、设置页和窗口标题会显示具体测试构建号与构建时间；反馈问题时请带上该版本号，方便我们快速定位。\n• 语音与模型体验：语音播报新增声音输出状态提示与快捷设置入口，输出设备跟随系统默认声音设备，减少“有提示却没声音”的情况；并优化了语音横幅与模型线路提示。\n\n【下一版 1.1.3 预告】\n我们正在开发“NC 编程工作台”，面向数控加工车间：\n• 程序库：导入 NC 程序，自动解析刀具、转速、进给与运动段；\n• 程序单/工序卡：A4 横向自动生成，可打印或导出，包含零件示意图、对刀示意图与对刀说明；\n• 刀库核对防错：核对项默认开启，未完成核对时打印按钮不可用，续页每页重复核对，避免错刀、漏刀；\n• 模板可自定义：支持导入公司自有程序单模板，并提供常用车间模板；\n• 机床与后处理：机床与后处理映射、后处理导入向导，逐步覆盖常用机床系统。\n此外还会持续打磨托盘驻留、语音音色稳定、播放状态条与数据目录迁移等体验。以上为计划内容，具体以实际发布为准。\n\n【感谢】\n特别感谢微信好友「我不是老板」「打工皇帝」「老刘设计」「这个领导我不认」「老李」「星星」等热心朋友提出的建议和测试报告，一线反馈是我们改进的最大动力。\n\n【下载与反馈】\n• 本期提供完整安装包（约 368 MB），支持从任意旧版本（含 1.1.1、1.1.0 及更早版本，或跳过版本、版本号无法识别）直接覆盖安装，配置、对话记录与历史成果不会丢失；本期暂不提供增量补丁包。\n• 下载地址（GitHub 发布页，含安装包与 SHA-256 校验值）：https://github.com/jakelin82/ziren-announcements/releases/tag/v1.1.2\n• 旧版本客户端若只有一个下载按钮，直接点击“下载更新”即可，下载的就是完整安装包。\n• 安装器暂未做代码签名，如弹出“Windows 已保护你的电脑”，请点击“更多信息”→“仍要运行”完成安装；正式版将补齐代码签名。\n• 梓人目前仍是免费测试版，不收取费用；欢迎通过作者微信或 GitHub Issues 反馈：https://github.com/jakelin82/ziren-announcements/issues\n\n感谢各位工程师的支持与包容！",
+    "publishedAt": "2026-12-29T05:25:37+08:00",
     "channel": "gouwei-stable",
-    "version": "1.1.1",
-    "downloadUrl": "https://github.com/jakelin82/ziren-announcements/releases/download/v1.1.1/ziren-1.1.1-win-x64-patch-setup.exe",
-    "packageName": "ziren-1.1.1-win-x64-patch-setup.exe",
-    "packageSha256": "9453d8e7816fe9cae0c6283281f5a8dd00729b90ca8d4a27bba2091d37514f13",
-    "patchBaseVersions": [
-      "1.1.0"
-    ],
-    "fullPackageUrl": "https://github.com/jakelin82/ziren-announcements/releases/download/v1.1.1/ziren-1.1.1-win-x64-setup.exe",
-    "fullPackageName": "ziren-1.1.1-win-x64-setup.exe",
-    "fullPackageSha256": "bdcc2450efa20e0489e1a911fb5a8d2cd93d2b8ca1fe0a745a31723aa70aa5ae"
+    "version": "1.1.2",
+    "downloadUrl": "https://github.com/jakelin82/ziren-announcements/releases/download/v1.1.2/ziren-1.1.2-win-x64-setup.exe",
+    "packageName": "ziren-1.1.2-win-x64-setup.exe",
+    "packageSha256": "f27fb3fc58d83541a910a5972f78ad44b27e95943cfcb2d9505b09b9accac6eb"
   }
 }
